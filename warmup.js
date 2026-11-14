@@ -21,4 +21,4 @@ const next = makeCounter();
 next();
 next();
 console.log(next());
-// console.log('0', 0 = '0');
+// console.log(0  '0', 0 = '0');
